@@ -461,14 +461,14 @@ body {
 .callout {
   border: none;
   background-color: var(--background-secondary);
-  border-left: 4px solid rgb(var(--callout-color));
+  border-left: 4px solid var(--callout-color);
 }
 .callout-title-inner {
   font-weight: bold;
   margin-left: 0.4em;
 }
 .callout-title {
-  background-color: rgba(var(--callout-color), 0.14);
+  background-color: color-mix(in srgb, var(--callout-color) 14%, transparent);
 }
 
 
